@@ -1,0 +1,19 @@
+# Language-specific builds
+go/*/go.sum
+rust/*/target/
+csharp/*/bin/
+csharp/*/obj/
+java/*/target/
+cpp/*/build/
+swift/*/.build/
+typescript/*/node_modules/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# OS
+Thumbs.db
